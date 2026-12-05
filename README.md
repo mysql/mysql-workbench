@@ -2,6 +2,12 @@
 
 Copyright (c) 2007, 2026, Oracle and/or its affiliates.
 
+## EOL Notice
+
+This repository contains the legacy MySQL Workbench 8.0, which has reached end-of-life and is no longer maintained. MySQL Workbench 8 is replaced by a new implementation built on MySQL Shell and is in active development. Source code of MySQL Workbench 26 and newer is published at https://github.com/mysql/mysql-shell-plugins
+
+---
+
 This is a release of [MySQL Workbench](https://mysqlworkbench.org), a graphical tool for working with MySQL servers and databases.
 
 ![Home screen on Windows](https://dev.mysql.com/doc/workbench/en/images/wb-home-screen-new.png)
